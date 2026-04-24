@@ -1,0 +1,8 @@
+command:
+  - streamlit
+  - run
+  - app.py
+
+env:
+  - name: DASHBOARD_URL
+    value: ""
